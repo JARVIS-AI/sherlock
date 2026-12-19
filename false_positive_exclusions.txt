@@ -15,8 +15,8 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Kongregate
 Linktree
-LushStories
 Memrise
 Minecraft
 ObservableHQ
@@ -35,6 +35,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
